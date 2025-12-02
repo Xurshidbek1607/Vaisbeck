@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alimboevich Vaisbeck</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #292929; /* Orqa fon rang */
+            color: #f4cc6d; /* Matn rang */
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            background-color: #111214; /* Header fon rangi */
+            color: #f4cc6d; /* Header matn rangi */
+            padding: 20px;
+            border-bottom: 4px solid #111214;
+            border-radius: 0 0 16px 16px;
+            position: relative;
+        }
+
+        header img {
+            border-radius: 50%;
+            width: 100px; /* Profil rasmi o'lchami */
+            height: 100px; /* Profil rasmi o'lchami */
+            background-color: #f4cc6d; /* Profil rasmi joyi uchun aylana fon rangi */
+            border: 4px solid #f4cc6d; /* Profil rasmi chetining rangi */
+            margin-right: 30px; /* Profil rasmi va matn orasidagi masofa */
+            margin-left: 85px; /* Profil rasmni o'ngga surish */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em; /* Matn hajmi kattalashtirildi */
+            font-weight: 700;
+            color: #f4cc6d;
+        }
+
+        .two-columns {
+            display: flex;
+            gap: 20px;
+        }
+
+        .two-columns .column {
+            flex: 1;
+            background: #292929;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        a {
+            color: #f4cc6d;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            header img {
+                margin: 0 0 20px 0;
+            }
+
+            header h1 {
+                font-size: 2.5em;
+            }
+
+            .two-columns {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://i.postimg.cc/FsWwmpGJ/IMG-20251128-212932-416.jpg">
+        <h1>Alimboevich Vaisbek</h1>
+    </header>
+    <div class="container">
+        <div class="two-columns">
+            <div class="column" id="biography">
+                <h2 style="color: #f4cc6d;">Biografiya</h2>
+                <p><strong>Ism:</strong> Vaisbek G'oyibov Alimboy o'g'li</p>
+                <p><strong>Tug'ilgan joy:</strong> Xorazm viloyati</p>
+                <p><strong>Tug'ilgan sana:</strong> 29.08.2005 (20 yosh)</p>
+                <p><strong>Qiziqishlar:</strong> Grafik dizayn va Android dasturlash</p>
+                <p><strong>Ta'lim:</strong> Ma'mun Universiteti, Iqtisodiyot fakulteti 3-kurs talabasi</p>
+            </div>
+            <div class="column" id="contact">
+                <h2 style="color: #f4cc6d;">Kontakt</h2>
+                <p><strong>Telegram:</strong> <a href="https://t.me/Vaisbek">@Vaisbek</a></p>
+                <p><strong>Instagram:</strong> <a href="https://instagram.com/Vaisbeck">@Vaisbeck</a></p>
+                <p><strong>Twitter or X:</strong> <a href="https://twitter.com/Vaisbeck">@Vaisbeck</a></p>
+                <p><strong>Email:</strong> <a href="mailto:imvaisbeck@gmail.com">imvaisbeck@gmail.com</a></p>
+                <p><strong>Telefon:</strong> +998944441804, +998339350055</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
